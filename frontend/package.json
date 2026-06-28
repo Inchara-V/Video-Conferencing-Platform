@@ -14,9 +14,9 @@
     "http-status": "^1.7.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.21.1",
+    "react-router-dom": "^6.30.4",
     "react-scripts": "5.0.1",
-    "socket.io-client": "^4.7.3",
+    "socket.io-client": "^4.8.3",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
